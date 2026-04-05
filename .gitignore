@@ -1,0 +1,30 @@
+# Unity generated
+Library/
+Temp/
+Logs/
+Obj/
+obj/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Unity build
+Build/
+Builds/
+*.apk
+*.aab
+*.ipa
+
+# Visual Studio
+.vs/
+*.sln
+*.csproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Third-party SDKs (reinstallable)
+Assets/NRSDK/
+Assets/Plugins/
+Assets/TextMesh Pro/
